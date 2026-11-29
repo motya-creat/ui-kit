@@ -1,0 +1,10 @@
+.link {
+    text-align: center;
+    color: #fff;
+}
+.underlined {
+    text-decoration: underline;
+}
+.none-decoration {
+    text-decoration: none;
+}
