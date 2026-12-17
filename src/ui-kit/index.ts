@@ -1,2 +1,8 @@
 export { Button } from './Button'
 export { Link } from './Link'
+export { Form } from './Form'
+export { Input } from './Input'
+export { Modal } from './Modal'
+export { Popup } from './Popup'
+export { YandexMap } from './YandexMap'
+export { MapPoint, YandexMapProps } from './YandexMap'

@@ -1,15 +1,14 @@
-import { Button, Link} from './ui-kit'
-import "./App.css"
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { MainLayout } from './app/layout';
+import { MapPage } from './pages/MapPage';
 
-function App() {
-  
-// 2 компонента ГОТОВО ! ЕЩЁ ОЧЕНЬ МНОГО
-  return (
-    <>
-      <Button variant='primary'>gwege</Button>
-      <Link path="#" target='_blank' variant='none-decoration'>gwege</Link>
-    </>
-  )
-}
-
-export default App
+export const App = () => (
+  <BrowserRouter>
+    <Routes>
+      <Route element={<MainLayout />}>
+        <Route path="/" element={<div>Home</div>} />
+        <Route path="/map" element={<MapPage />} />
+      </Route>
+    </Routes>
+  </BrowserRouter>
+);
